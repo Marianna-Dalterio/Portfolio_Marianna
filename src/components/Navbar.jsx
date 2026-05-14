@@ -6,7 +6,8 @@ export default function Navbar() {
       <div className="container">
         {/* Logo */}
         <a href="#hero" className="navbar-brand">
-          MD<span className="logo-dot">.</span>
+          {/* MD<span className="logo-dot">.</span> */}
+          Marianna <span className="logo-dot">D'Alterio</span>
         </a>
 
         {/* Hamburger mobile */}
@@ -51,11 +52,11 @@ export default function Navbar() {
             </li>
             <li className="nav-item">
               <a
-                href="/Marianna D'Alterio-CV.pdf"
+                href="/marianna-dalterio-cv.pdf"
                 download
                 className="btn btn-outline-light btn-sm"
               >
-                Scarica CV ↓
+                Scarica CV
               </a>
             </li>
           </ul>

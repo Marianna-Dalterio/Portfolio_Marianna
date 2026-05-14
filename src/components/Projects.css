@@ -1,0 +1,57 @@
+.projects-section {
+  padding: 100px 0;
+}
+
+.project-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.project-card .card-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.5rem;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.project-card .card-text {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.stack-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.stack-badges .badge {
+  background-color: transparent;
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
+  font-weight: 400;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 100px;
+}
+
+.project-links {
+  background-color: transparent;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  gap: 16px;
+}
+
+.project-links a {
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.project-links a:hover {
+  opacity: 0.7;
+}

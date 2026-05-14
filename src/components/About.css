@@ -1,0 +1,12 @@
+.about-section {
+  padding: 100px 0;
+}
+
+.about-text {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  color: var(--color-text-muted);
+  max-width: 750px;
+  margin: 0 auto;        /* centra il blocco */
+  text-align: center;
+}

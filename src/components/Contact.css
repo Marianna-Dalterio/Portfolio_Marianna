@@ -1,0 +1,28 @@
+.contact-section {
+  padding: 100px 0;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 400px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.contact-item i {
+  font-size: 1.3rem;
+  color: var(--color-accent);
+}
+
+.contact-item:hover {
+  color: var(--color-accent);
+}
