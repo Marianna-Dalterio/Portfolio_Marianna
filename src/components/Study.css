@@ -5,7 +5,7 @@
 /* Contenitore timeline — la linea verticale è lo ::before */
 .timeline {
   position: relative;
-  padding-left: 40px;
+  padding-left: 60px;
   margin-top: 48px;
 }
 
@@ -28,7 +28,7 @@
 /* Il cerchio sulla linea */
 .timeline-dot {
   position: absolute;
-  left: -47px;
+  left: -67px;
   top: 6px;
   width: 14px;
   height: 14px;
@@ -48,6 +48,6 @@
 .timeline-text {
   color: var(--color-text-muted);
   line-height: 1.8;
-  max-width: 700px;
+  max-width: 100%;
 }
 
